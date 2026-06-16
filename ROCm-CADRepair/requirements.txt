@@ -1,0 +1,13 @@
+transformers
+accelerate
+datasets
+safetensors
+huggingface_hub
+pillow
+cadquery
+trimesh
+pandas
+numpy
+tqdm
+psutil
+matplotlib

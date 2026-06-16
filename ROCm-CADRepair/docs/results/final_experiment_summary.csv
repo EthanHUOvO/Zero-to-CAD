@@ -1,0 +1,4 @@
+sample,type,candidates,raw_success,raw_success_rate,pipeline_success,pipeline_success_rate,selected_raw,selected_safe,main_finding
+part_001,simple stepped structure,9,3,33.3%,9,100%,3,6,safe fallback significantly repairs geometry-operation failures
+part_002,L-shaped mechanical bracket,5,3,60.0%,3,60.0%,3,0,raw-first strategy is necessary; rule repair has limited effect on NameError or structural errors
+part_003,multi-hole flange bracket,5,1,20.0%,4,80.0%,1,3,fallback significantly improves final STEP/STL export on complex structures
